@@ -7,8 +7,10 @@ Spike
 Category | Info
 :---: | :---:
 Filename | Spike.tscn
-Collision Type | [01100 Semi Dangerous](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types#01100-semi-dangerous)
-
+Collision Type | [Semi Dangerous](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types#01100-semi-dangerous)
 
 ## Description
 
+## Usage
+
+## Trivia
