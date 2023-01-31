@@ -7,7 +7,7 @@ KillFloor is a basic object that prevents the player from going to far out of bo
 Category | Info
 :---: | :---:
 Filename | KillFloor.tscn
-Script | None
+Script | *None*
 [Collision Type](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types) | Dangerous
 Can be placed in Editor? | Yes
 Object Type | Normal
@@ -28,8 +28,8 @@ Order | int
 In normal gameplay, KillFloor is invisible.
 
 In the editor it takes the appearence of plane that fades out on the bottom and on it's sides.
-It has a little stick on top, which indicates which way it is currently facing. It's effects are aplied in the opposite direction,
-so this should be facing towards the level, and not away from it.
+It has a little stick on top, which indicates which way it is currently facing. It's effects are aplied in the opposite direction to which it faces,
+so it should be facing towards the level, and not away from it.
 
 ## Usage
 
@@ -37,8 +37,8 @@ KillFloor should be used to prevent the player from going too far out of bounds.
 It should only be used outside the level boundaries.
 This doesn't mean that they cannot be obstacles, for example, they can be placed at the bottom of a pit, to kill a player if they fail a jump.
 
-The KillFloor extends very far, way farther than the visuals imply, so placing multiple KillFloors next to each other won't be necceserary,
-unless the level is very long, and even in that case, scaling up the KillFloor can suffice.
+The KillFloor extends very far, way farther than the visuals imply, so placing multiple KillFloors next to each other won't be necceserary.
+Even if the level is very long, just scaling up the KillFloor can suffice.
 
 ## Trivia
 

@@ -31,18 +31,20 @@ If the player collides with this object, it will go into the fail state.
 Depending on the character and with precise spacing, you are able to jump off these objects, and the player won't consider is as touching them.
 This was a bug in plat that effected all objects, but it was turned into a feature that can be now toggled on or off.
 
-Example objects: [[Spike.tscn|spike.tscn]]
+Example objects: [[Spike|spike.tscn]]
 
 ### 00011 Teleporter
 
 If the player collides with this object, the player will stop moving and stop recieving input. The player will then call the object `teleport()` method with these parameters:
 
-> `teleport(TIMER, COLLECTIBLE, UNLOCK, RECORDING)`
-> 
-> TIMER = When the player collided with the object.
-> COLLECTIBLE = A list of collectibles the player collected.
-> UNLOCK = A list of unlocks the player collected.
-> RECORDING = A recording of the player.
+```
+teleport(TIMER, COLLECTIBLE, UNLOCK, RECORDING)
+
+TIMER = When the player collided with the object.
+COLLECTIBLE = A list of collectibles the player collected.
+UNLOCK = A list of unlocks the player collected.
+RECORDING = A recording of the player.
+```
 
 The object can then do whatever it sees fit with this information.
 

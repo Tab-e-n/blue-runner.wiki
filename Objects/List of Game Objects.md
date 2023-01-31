@@ -20,7 +20,7 @@ This page contains a list of all game objects.
 
  - HoverText.tscn
  - Light_Point.tscn
- - Waterfall.tscn
+ - [[Waterfall.tscn|Waterfall.tscn]]
 
 ### Ground
 
