@@ -2,8 +2,8 @@
 
 This is a list of all the different Collision Types SR uses. If custom objects can collide with the player,
 the binary numbers should be used to set the `collision_layer` and `collision_mask` appropriately,
-so that the player can respond in the desired manor. You can use other bitmasks that are not listed here, it
-just can have unintended side effects when i decide to give the player special reactions to them.
+so that the player can respond in the desired manor. You can use other bitmasks that are not listed here, however it
+can have unintended side effects when i decide to give the player special reactions to those bitmasks.
 
 ### 00000 No Collision
 

@@ -8,7 +8,7 @@ Category | Info
 :---: | :---:
 Filename | Waterfall.tscn
 Script | Waterfall.gd
-[Collision Type](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types) | *Only a animated sprite*
+[Collision Type](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types) | *Only an animated sprite*
 Can be placed in Editor? | Yes
 Object Type | Normal
 Object Layer | Selected
@@ -28,6 +28,6 @@ Frame | int
 
 ## Usage
 
-Most of the time it will be used as decoration, however you can use it to hide a cool secret, because it is slightly transparent.
+Most of the time it will be usefull as decoration, however you can use it to hide a cool secret, because it is slightly transparent.
 
 ## Trivia
