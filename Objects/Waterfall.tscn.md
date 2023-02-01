@@ -17,17 +17,21 @@ Object Layer | Selected
 
 Property | Type
 :---: | :---:
-Scale | Vector2
-Rotation | float
-Z Index | int
-Color | Color
-Order | int
-Frame | int
+`scale` | Vector2
+`rotation` | float
+`z_index` | int
+`color` | Color
+`order` | int
+`frame` | int
 
 ## Description
 
+### [[Edit Mode|Level-Editor#Edit]] Interactions
+
+By hodling the left mouse button and moving the mouse up and down, you can shift the `frame` value.
+
 ## Usage
 
-Most of the time it will be usefull as decoration, however you can use it to hide a cool secret, because it is slightly transparent.
+Most of the time it will be usefull only as decoration, however you can use it to hide a cool secret behind it, because it is slightly transparent.
 
 ## Trivia

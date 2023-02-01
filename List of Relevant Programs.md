@@ -1,0 +1,29 @@
+*This page was last updated with version 1.0.0*
+
+This page contains a list of all programs that are in some way relevenant to Sonic Runner,
+either being its precursor, great help when developing it or an inspiration.
+
+### Development
+
+Program | What i used it for
+:---: | :---:
+Godot | The game engine the game runs
+Gimp | Used for all of the games assets
+Lospec | Cool palletes
+SoundBFXR | Sound effect generator
+Audacity | Sound effect editor
+
+### Precursors or Referenced Games
+
+Game | Description
+:---: | :---:
+plat; the video game | Simple fun plat-. SR was developed from this game.
+Softlocked | Game jam game, it's about you trying to softlock yourself.
+Greenbox Adventures | Unreleased game, first actual platformer i ever worked on.
+
+### Inspiration
+
+Source | What got made in the image of it
+:---: | :---:
+Super Meat Boy | Just the whole game in general
+Trackmania | Ghost mechanic

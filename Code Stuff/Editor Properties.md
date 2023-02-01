@@ -1,4 +1,3 @@
-[](https://github.com/Tab-e-n/blue-runner/labels/mods)
 *This page was last updated with version 1.0.0*
 
 `editor_properties` is a list that contains object information, that tells the editor what it should do with an object, among other things.

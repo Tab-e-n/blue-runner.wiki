@@ -17,10 +17,10 @@ Object Layer | Selected
 
 Property | Type
 :---: | :---:
-Scale | Vector2
-Z Index | int
-Color | Color
-Order | int
+`scale` | Vector2
+`z_index` | int
+`color` | Color
+`order` | int
 
 ## Description
 
@@ -28,6 +28,10 @@ Despite what it's name might imply, spike has an appearence of two spinning sawb
 and the smaller and darker colored blade spinning counter clock wise.
 
 When placing it in the editor, it also gains a red circle, which indicates it's hitbox.
+
+### [[Edit Mode|Level-Editor#Edit]] Interactions
+
+Spike has no edit mode interactions.
 
 ## Usage
 

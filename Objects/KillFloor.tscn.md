@@ -17,11 +17,11 @@ Object Layer | Selected
 
 Property | Type
 :---: | :---:
-Scale | Vector2
-Rotation | float
-Z Index | int
-Color | Color
-Order | int
+`scale` | Vector2
+`rotation` | float
+`z_index` | int
+`color` | Color
+`order` | int
 
 ## Description
 
@@ -30,6 +30,10 @@ In normal gameplay, KillFloor is invisible.
 In the editor it takes the appearence of plane that fades out on the bottom and on it's sides.
 It has a little stick on top, which indicates which way it is currently facing. It's effects are aplied in the opposite direction to which it faces,
 so it should be facing towards the level, and not away from it.
+
+### [[Edit Mode|Level-Editor#Edit]] Interactions
+
+KillFloor has no edit mode interactions.
 
 ## Usage
 

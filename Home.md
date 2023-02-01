@@ -5,4 +5,4 @@ It will slowly get filled with more pages about the game, whenever i get the tim
 
 Here are some pages where you can start at:
 
-\| [[About|About]] \| [[List of Levels|List-of-Levels]] \| [[List of Game Objects|List-of-Game-Objects]] \|
+\| [[About|About]] \| [[List of Levels|List-of-Levels]] \| [[Sonic Runner Editor|Sonic-Runner-Editor]] \| [[List of Game Objects|List-of-Game-Objects]] \| [[List of Relevant Programs|List-of Relevant-Programs]] \|
