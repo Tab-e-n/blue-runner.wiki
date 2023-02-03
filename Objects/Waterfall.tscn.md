@@ -10,8 +10,8 @@ Filename | Waterfall.tscn
 Script | Waterfall.gd
 [Collision Type](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types) | *Only an animated sprite*
 Can be placed in Editor? | Yes
-Object Type | Normal
-Object Layer | Selected
+[Object Type](https://github.com/Tab-e-n/blue-runner/wiki/Editor-Properties) | Normal
+[Object Layer](https://github.com/Tab-e-n/blue-runner/wiki/Editor-Properties) | Selected
 
 ### Editable Properties
 
@@ -25,6 +25,10 @@ Property | Type
 `frame` | int
 
 ## Description
+
+Waterfall is tall rectangle that represents a waterfall. It is trasparent.
+
+The frame value determines which frame the Waterfall animation starts at.
 
 ### [[Edit Mode|Level-Editor#Edit]] Interactions
 

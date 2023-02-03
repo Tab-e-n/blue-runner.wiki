@@ -10,8 +10,8 @@ Filename | KillFloor.tscn
 Script | *None*
 [Collision Type](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types) | Dangerous
 Can be placed in Editor? | Yes
-Object Type | Normal
-Object Layer | Selected
+[Object Type](https://github.com/Tab-e-n/blue-runner/wiki/Editor-Properties) | Normal
+[Object Layer](https://github.com/Tab-e-n/blue-runner/wiki/Editor-Properties) | Selected
 
 ### Editable Properties
 

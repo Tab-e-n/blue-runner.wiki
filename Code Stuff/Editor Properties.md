@@ -3,20 +3,43 @@
 `editor_properties` is a list that contains object information, that tells the editor what it should do with an object, among other things.
 Every object in the editor has `editor_properties`. 
 
-## `object_path`
+*Example from Waterfall.tscn:*
 
-## `object_type`
+```
+var editor_properties : Dictionary = {
+	"object_path" : "res://Objects/Decor/Waterfall.tscn",
+	"object_type" : "normal",
+	"layer" : "selected",
+	"rect" : Rect2(0, 0, 36, 256),
+	"editable_properties" : {
+		"frame" : [TYPE_INT, 0, 11, 1]
+	},
+	"unchangeable_properties" : {
+		"scale" : false,
+		"rotation" : false,
+		"z_index" : false,
+		"color" : false,
+		"order" : false,
+	},
+	"attachable" : false,
+}
+```
 
-*Example:* `"object_type" : "camera",`
+## `"object_path"`
+
+`"object_path"` stores the location of the object in the filesystem.
+It is needed by the editor to be able for it to make a new object.
+
+## `"object_type"`
 
 `"object_type"` values:
 
- - "normal"
- - "player"
- - "ghost"
- - "finish"
- - "camera"
- - "bg"
+ - `"normal"`
+ - `"player"`
+ - `"ghost"`
+ - `"finish"`
+ - `"camera"`
+ - `"bg"`
 
 Normal type objects can be placed multiple times per level, but every other object type can only appear once.
 Most objects have the normal object type.
@@ -50,16 +73,14 @@ BG objects should always be in the `/Objects/Backgrounds/` folder.
 
 They require the methods `ready_up(Node2D)` and `update_self(Vector2)`.
 
-## `layer`
-
-*Example:* `"layer" : "bg",`
+## `"layer"`
 
 `"layer"` values:
 
- - "selected"
- - "bg"
- - "special"
- - "camera"
+ - `"selected"`
+ - `"bg"`
+ - `"special"`
+ - `"camera"`
 
 When layer is equal to selected, it basicaly means that the object will go into one of the 4 layers that you can choose in the editor:
 
@@ -68,16 +89,20 @@ When layer is equal to selected, it basicaly means that the object will go into 
  - center
  - front
 
-*Out of these layers, background is the furthest back and front is the furthest in front.*
-*Only the center layer has collision.*
-
 The other layer options will put the object outside of the level editors reach, unless the object is of a special object type.
 For normal objects always use the selected layer.
 
-## `rect`
+## `"rect"`
 
-## `editable_properties`
+## `"editable_properties"`
 
-## `unchangeable_properties`
+## `"unchangeable_properties"`
 
-## `attachable`
+## `"attachable"`
+
+`"attachable"` values:
+
+ - true
+ - false
+
+This property determines if the object is an attachable. You can read more about these types of objects [[here|Attachables]].
