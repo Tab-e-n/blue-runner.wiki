@@ -15,7 +15,7 @@ The object has collision. The player will not have any special reaction to touch
 
 ### 11000 Breakable
 
-The object has collision. When the player has `break_breakables` turned on, the player will set the objects `break_active` to true and `break_position` to the players position.
+The object has collision. When the player has `break_breakables` turned on and collides with this object, the player will set the objects `break_active` to true and `break_position` to the players position.
 The object should disable it's collision and disappear, as if it was broken.
 
 ### 00100 Dangerous
