@@ -7,4 +7,4 @@ If you spot any errors, please post them in the Issues tab.
 
 Here are some pages where you could start at:
 
-\| [[About|About]] \| [[Sonic Runner Editor|Sonic-Runner-Editor]] \| [[List of Levels|List-of-Levels]] \| [[List of Game Objects|List-of-Game-Objects]] \| [[List of Relevant Programs|List-of Relevant-Programs]] \|
+\| [[About Sonic Runner|About]] \| [[Sonic Runner Editor|Sonic-Runner-Editor]] \| [[List of Levels|List-of-Levels]] \| [[List of Game Objects|List-of-Game-Objects]] \| [[List of Relevant Programs|List-of-Relevant-Programs]] \|

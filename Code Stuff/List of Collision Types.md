@@ -1,6 +1,7 @@
-*This page was last updated with version 1.0.0*
+*This page was last updated with version 1.1.0*
 
 This is a list of all the different Collision Types SR uses. If custom objects can collide with the player,
+(ig. it is a CollisionObject2D in Godot)
 the binary numbers should be used to set the `collision_layer` and `collision_mask` appropriately,
 so that the player can respond in the desired manor. You can use other bitmasks that are not listed here, however it
 can have unintended side effects when i decide to give the player special reactions to those bitmasks.
@@ -22,7 +23,7 @@ The object should disable it's collision and disappear, as if it was broken.
 
 If the player collides with this object, it will go into the fail state.
 
-Example objects: [[KillFloor|killfloor.tscn]]
+Example objects: [[KillFloor|KillFloor.tscn]]
 
 ### 01100 Semi Dangerous
 
@@ -31,7 +32,7 @@ If the player collides with this object, it will go into the fail state.
 Depending on the character and with precise spacing, you are able to jump off these objects, and the player won't consider is as touching them.
 This was a bug in plat that effected all objects, but it was turned into a feature that can be now toggled on or off.
 
-Example objects: [[Spike|spike.tscn]]
+Example objects: [[Spike|Spike.tscn]]
 
 ### 00011 Teleporter
 

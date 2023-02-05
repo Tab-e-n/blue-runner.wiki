@@ -1,4 +1,4 @@
-*This page was last updated with version 1.0.0*
+*This page was last updated with version 1.1.0*
 
 This page contains a list of all programs that are in some way relevenant to Sonic Runner,
 either being its precursor, great help when developing it or an inspiration.

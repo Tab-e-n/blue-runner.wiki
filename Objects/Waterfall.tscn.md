@@ -1,4 +1,4 @@
-*This page was last updated with version 1.0.0*
+*This page was last updated with version 1.1.0*
 
 A simple animated waterfall.
 
@@ -6,7 +6,7 @@ A simple animated waterfall.
 
 Category | Info
 :---: | :---:
-Filename | Waterfall.tscn
+Filepath | `res://Objects/Decor/Waterfall.tscn`
 Script | Waterfall.gd
 [Collision Type](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types) | *Only an animated sprite*
 Can be placed in Editor? | Yes
@@ -24,15 +24,15 @@ Property | Type
 `order` | int
 `frame` | int
 
+### [[Edit Mode|Level-Editor#Edit]] Interactions
+
+By hodling the left mouse button and moving the mouse up and down, you can shift the `frame` value.
+
 ## Description
 
 Waterfall is tall rectangle that represents a waterfall. It is trasparent.
 
 The frame value determines which frame the Waterfall animation starts at.
-
-### [[Edit Mode|Level-Editor#Edit]] Interactions
-
-By hodling the left mouse button and moving the mouse up and down, you can shift the `frame` value.
 
 ## Usage
 

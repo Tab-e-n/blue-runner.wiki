@@ -1,31 +1,31 @@
-*This page was last updated with version 1.0.0*
+*This page was last updated with version 1.1.0*
 
 This page contains a list of all game objects.
 
 ### Player
 
- - Player.tscn
- - Ghost.tscn
- - Player_Old.tscn
+ - [[Player.tscn|Player.tscn]]
+ - [[Ghost.tscn|Ghost.tscn]]
+ - [[Player_Old.tscn|Player_Old.tscn]]
 
 ### Character
 
- - S1_Character.tscn
- - S1_Particle.tscn
- - XT9_Character.tscn
- - Template_Character.tscn
- - missing_Character.tscn
+ - [[S1_Character.tscn|S1_Character.tscn]]
+ - [[S1_Particle.tscn|S1_Particle.tscn]]
+ - [[XT9_Character.tscn|XT9_Character.tscn]]
+ - [[Template_Character.tscn|Template_Character.tscn]]
+ - [[missing_Character.tscn|missing_Character.tscn]]
 
 ### Decor
 
- - HoverText.tscn
- - Light_Point.tscn
+ - [[HoverText.tscn|HoverText.tscn]]
+ - [[Light_Point.tscn|Light_Point.tscn]]
  - [[Waterfall.tscn|Waterfall.tscn]]
 
 ### Ground
 
- - BreakableGlass.tscn
- - GroundGeneric.tscn
+ - [[BreakableGlass.tscn|BreakableGlass.tscn]]
+ - [[GroundGeneric.tscn|GroundGeneric.tscn]]
 
 ### Dangerous
 
@@ -34,24 +34,24 @@ This page contains a list of all game objects.
 
 ### Boosters
 
- - Mushroom.tscn
+ - [[Mushroom.tscn|Mushroom.tscn]]
 
 ### Attachable
 
- - Track.tscn
- - SpinningArm.tscn
+ - [[Track.tscn|Track.tscn]]
+ - [[SpinningArm.tscn|SpinningArm.tscn]]
 
 ### Special
 
- - Camera.tscn
- - Finish.tscn
- - Portal.tscn
- - Collectible.tscn
- - Level.tscn
+ - [[Camera.tscn|Camera.tscn]]
+ - [[Finish.tscn|Finish.tscn]]
+ - [[Portal.tscn|Portal.tscn]]
+ - [[Collectible.tscn|Collectible.tscn]]
+ - [[Level.tscn|Level.tscn]]
 
 ### Backgrounds
 
- - BG_WaterWay.tscn
+ - [[BG_WaterWay.tscn|BG_WaterWay.tscn]]
 
 ### Tilesets
 

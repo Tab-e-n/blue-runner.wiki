@@ -1,4 +1,4 @@
-*This page was last updated with version 1.0.0*
+*This page was last updated with version 1.1.0*
 
 Spike is a basic object that poses a threat to the player.
 
@@ -6,7 +6,7 @@ Spike is a basic object that poses a threat to the player.
 
 Category | Info
 :---: | :---:
-Filename | Spike.tscn
+Filepath | `res://Objects/Spike.tscn`
 Script | Spike.gd
 [Collision Type](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types) | Semi Dangerous
 Can be placed in Editor? | Yes
@@ -22,16 +22,16 @@ Property | Type
 `color` | Color
 `order` | int
 
+### [[Edit Mode|Level-Editor#Edit]] Interactions
+
+Spike has no edit mode interactions.
+
 ## Description
 
 Despite what it's name might imply, spike has an appearence of two spinning sawblades, the larger and lighter colored blade spinning clockwise,
 and the smaller and darker colored blade spinning counter clock wise.
 
 When placing it in the editor, it also gains a red circle, which indicates it's hitbox.
-
-### [[Edit Mode|Level-Editor#Edit]] Interactions
-
-Spike has no edit mode interactions.
 
 ## Usage
 

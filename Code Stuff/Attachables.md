@@ -1,4 +1,4 @@
-*This page was last updated with version 1.0.0*
+*This page was last updated with version 1.1.0*
 
 Attachables are special kinds of objects that have the [[editor property|Editor-Properties]] `attachable` set to true.
 An attachables basicaly is an object, that can have other objects attached to it, hence the name.

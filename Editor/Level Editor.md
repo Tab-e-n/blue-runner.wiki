@@ -63,7 +63,7 @@ Property | What it is
 `flip_h` | Is the decor horizontaly flipped.
 `flip_v` | Is the decor verticaly flipped.
 
-If the current tab is objects, there will be an addition ... button, that when pressed will bring up object specific properties that can be edited.
+If the current tab is objects, there will be an additional ... button, that when pressed will bring up object specific properties that can be edited.
 
 #### Tile Edit Panel
 

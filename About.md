@@ -1,7 +1,1 @@
-The about section.
-
-[[Part 2|about#part-2]]
-
-# Part 1
-
-# Part 2
+Sonic Runner is a fast-paced platformer game. It takes inspiration mostly from Super Meat Boy.
