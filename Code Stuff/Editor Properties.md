@@ -7,6 +7,7 @@ Every object in the editor has `editor_properties`.
 
 ```
 var editor_properties : Dictionary = {
+	"description" : "A waterfall decoration.",
 	"object_path" : "res://Objects/Decor/Waterfall.tscn",
 	"object_type" : "normal",
 	"layer" : "selected",
@@ -24,6 +25,13 @@ var editor_properties : Dictionary = {
 	"attachable" : false,
 }
 ```
+
+## `"description"`
+
+`"description"` is a short description of what the object is a what to do with it.
+When the player presses the hint button in the bottom right, the level editor will display this text.
+
+This is currently the only property that you can omit from `editor_properties`.
 
 ## `"object_path"`
 
@@ -103,6 +111,38 @@ There is currently no way to make a bounding box that isn't a rectangle or squar
 
 ## `"editable_properties"`
 
+```
+"editable_properties" : {
+	PROPERTY_NAME : [TYPE, MIN, MAX, STEP]
+},
+```
+
+This dictionary dictates any object specific properties you want the user to be able to edit. When making a new object from the selected object,
+the editor will only copy values from the selected object to the new object that are defined here.
+
+PROPERTY_NAME should be the name that you gave to the variable. So if you have a variable named for example `disappear_timer` this should be `"disappear_timer"`.
+
+TYPE should be on of the [Godot variant type constants](https://docs.godotengine.org/en/3.2/classes/class_%40globalscope.html#enum-globalscope-variant-type), depending on what data type the variable is.
+The currently supported data types are:
+
+ - TYPE_INT
+ - TYPE_REAL
+ - TYPE_VECTOR2
+ - TYPE_VECTOR3
+ - TYPE_COLOR
+ - TYPE_STRING
+ - TYPE_BOOL
+
+TYPE also supports TYPE_NIL. If TYPE is TYPE_NIL, the [[edit panel|Level-Editor#Item-Edit-Panel]] will say that the property can't be edited directly.
+This should be used for properties that aren't supported, but which you still want a new object to have from the selected object.
+
+MIN, MAX and STEP only have an effect if the TYPE is TYPE_INT, TYPE_REAL, TYPE_VECTOR2 or TYPE_VECTOR3.
+For TYPE_INT, MIN, MAX and STEP should be integers.
+
+MIN sets the minimal value of the property and MAX sets the maximal value of the property. If they are the same, there will be no limit.
+
+If STEP is greater than zero, the value will be rounded to a multiple of STEP.
+
 ## `"unchangeable_properties"`
 
 ```
@@ -116,7 +156,7 @@ There is currently no way to make a bounding box that isn't a rectangle or squar
 ```
 *BOOL is either false or true.*
 
-This list dictates which of the 5 universal properties the user can edit through the [[edit panel|Level-Editor#Item-Edit-Panel]].
+This dictionary dictates which of the 5 universal properties all objects share the user can edit through the [[edit panel|Level-Editor#Item-Edit-Panel]].
 If a property on this list is set to true, it cannot be edited.
 
 ## `"attachable"`

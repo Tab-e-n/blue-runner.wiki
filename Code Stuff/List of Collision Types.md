@@ -1,10 +1,12 @@
 *This page was last updated with version 1.1.0*
 
 This is a list of all the different Collision Types SR uses. If custom objects can collide with the player,
-(ig. it is a CollisionObject2D in Godot)
+(ig. it is a PhysicsBody2D in Godot)
 the binary numbers should be used to set the `collision_layer` and `collision_mask` appropriately,
 so that the player can respond in the desired manor. You can use other bitmasks that are not listed here, however it
 can have unintended side effects when i decide to give the player special reactions to those bitmasks.
+
+*Sometimes, an objects collision type will be listed as "Area2D", since they aren't a PhysicsBody2D. These objects detect the player, but the player doesn't collide with them.*
 
 ### 00000 No Collision
 
