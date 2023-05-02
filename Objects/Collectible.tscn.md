@@ -1,6 +1,6 @@
 *This page was last updated with version 1.1.0*
 
-
+Collectible is a bonus.
 
 ### Game Information
 
@@ -34,6 +34,14 @@ The collectible's hitbox is larger than the bolt / key, and the color of the hit
 
 ## Usage
 
+Collectible should be used as a reward for an extra challenge that isn't required to beat the level.
 
+You can also use it as an incentive for the player to do something, like if the level has a faster way of being completed,
+but that way isn't very obvious, you could place a collectible there.
+
+You should only have 3 collectibles in a level, one with each id, since otherwise collecting one collectible of an id will collect all others of the same id,
+which might not be desireable. On the other hand, you can have as many different unlocks in a level as you want.
 
 ## Trivia
+
+ - Mark that's bonus

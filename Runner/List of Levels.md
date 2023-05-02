@@ -2,7 +2,7 @@
 
 This page contains almost every level i made for sonic runner, excluding levels that weren't interesting in any way.
 
-### Waterway
+### Waterway (OG)
 
 Filename | Level Name
 :---: | :---:
@@ -21,10 +21,10 @@ Level_1\-11 | They got it covered
 Level_1\-12 | Sunset Hopper
 Level_1\-13 | Like Clockwork
 Level_1\-14 | Glory Hole
-Level_1\-boss | *TBA*
+Level_1\-boss | *never made*
 Level_1\-A | Signal Tower
 Level_1\-B | Crystal Spinner
-Level_1\-C | *TBA*
+Level_1\-C | Remedy
 Level_1\--1 | float rock;
 
 ### Other Levels

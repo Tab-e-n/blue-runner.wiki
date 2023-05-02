@@ -16,8 +16,6 @@ Clicking on the level can do many different actions, depending on the [[editor m
 
 The cursor show the currently selected item. If you are in the tiles tab, the cursor will snap to the tilemap and a small grid will also be attached to the cursor.
 
-By pressing Ctrl+G, you are able to toggle grid snap. If it is on, objects and decor will snap to positions that are the multiples of 16.
-
 ### Place Panel
 
 The place panel is located on the top of the screen. You can open more of the panel by pressing the external button with arrows, or by pressing Alt+P.
@@ -166,11 +164,11 @@ If you don't know what attachables are, look [[here|Attachables]].
 
 ### Transform
 
-Transform is active when you are holding down the R key. You must however be in the objects or decor tab.
+Transform is active when you are holding down the R key, while you are in the objects or decor tab.
 
 When holding left click, you can scale the current item by dragging the mouse up or down.
 
-When you hold right click, the current item will stop in place and rotate to face the cursor position.
+When you hold right click, the current item will stop in place and rotate to face towards the cursors position.
 
 ### Edit
 
@@ -179,9 +177,7 @@ Edit is active when you are holding down the E key. This mode is only available 
 What it does changes depending on the object. You can read about the things edit mode can do to a specific object
 in the objects wiki page. A list of all objects can be found [[here|List-of-Game-Objects]].
 
-## Other Level Editor Related Topics
-
-### Layers
+## Layers
 
 You can select four different layer through the place panel, those being:
 
@@ -192,3 +188,65 @@ You can select four different layer through the place panel, those being:
 
 Out of these layers, background is the furthest back and front is the furthest in front.
 Only the center layer has collision. Every layer also has its own color and scale that can be set with the [[layer edit panel|Level-Editor#Layer-Edit-Panel]].
+
+## Default Shortcuts
+
+`Escape` - Return to main menu.
+
+`Ctrl+S` - Quick save level.
+
+`Ctrl+Shift+S` - Save level with popup.
+
+`Ctrl+L` - Load level.
+
+`Ctrl+N` - Create new level.
+
+`Ctrl+H` - Hide the GUI.
+
+`Ctrl+G` - This toggles grid snap. If it is on, objects and decor will snap to positions that are the multiples of 16.
+
+`Ctrl+1` - Background layer.
+
+`Ctrl+2` - Back layer.
+
+`Ctrl+3` - Center layer.
+
+`Ctrl+4` - Front layer.
+
+`Ctrl+M` - Unselect other modes (Switch to [[move mode|#Move]]).
+
+`Ctrl+A` - Switch to [[paint mode|#Paint]].
+
+`Ctrl+X` - Switch to [[erase mode|#Erase]].
+
+`Ctrl+C` - Switch to [[pick mode|#Pick]].
+
+`Z` - [[Move mode|#Move]].
+
+`Ctrl+Z` - Reset zoom to game camera zoom.
+
+`R` - [[Transform mode|#Transform]].
+
+`Ctrl+R` - Reset scale and rotation.
+
+`Alt+R` - Randomly scale and rotate.
+
+`E` - [[Edit mode|#Edit]].
+
+`Ctrl+J` - [[Attach mode|#Attach]].
+
+`Alt+T` - Switch to the tiles tab.
+
+`Alt+O` - Switch to the objects tab.
+
+`Alt+D` - Switch to the decor tab.
+
+`Alt+F` - Focus the file panel.
+
+`Alt+L` - Focus the edit layers panel.
+
+`Alt+I` - Focus the items panel.
+
+`Alt+E` - Focus the edit panel.
+
+`Alt+P` - Focus the place panel.
