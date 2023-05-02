@@ -1,5 +1,7 @@
 *This page was last updated with version 1.1.0*
 
+![KillFloor](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/kill_floor.png)
+
 KillFloor is a basic object that prevents the player from going to far out of bounds.
 
 ### Game Information

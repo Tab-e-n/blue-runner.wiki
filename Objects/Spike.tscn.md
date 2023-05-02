@@ -47,3 +47,7 @@ Spikes should not be used to prevent players going out of bounds, you should use
 - Spike.gd is the shortest script in sonic runner, being only 10 lines long with only 4 actually doing anything.
 
 ## Pictures
+
+![Saw 1](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_1.png)
+![Saw 2](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_2.png)
+![Unused Saw 3](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_3.png)
