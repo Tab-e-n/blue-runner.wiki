@@ -21,6 +21,10 @@ The object has collision. The player will not have any special reaction to touch
 The object has collision. When the player has `break_breakables` turned on and collides with this object, the player will set the objects `break_active` to true and `break_position` to the players position.
 The object should disable it's collision and disappear, as if it was broken.
 
+### 10010 Mover / Moving
+
+The object has collision. The player gains addition momentum when touching this object.
+
 ### 00100 Dangerous
 
 If the player collides with this object, it will go into the fail state.

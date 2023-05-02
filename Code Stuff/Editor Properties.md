@@ -1,6 +1,6 @@
 *This page was last updated with version 1.1.0*
 
-`editor_properties` is a list that contains object information, that tells the editor what it should do with an object, among other things.
+`editor_properties` is a list of object information, which tells the SR level editor how it should handle the object, among many other things.
 Every object in the editor has `editor_properties`. 
 
 *Example from Waterfall.tscn:*
@@ -56,9 +56,9 @@ Some object types have special rules that they need to follow. Unlike in SR, the
 
 ### Player Objects
 
-Player objects, as the name implies, are objects that represent the person who plays the game.
+Player objects, as the name implies, are objects that represent the player.
 
-They require a String variable `character_name`. It doesn't have to be editable.
+Their code needs to have a String variable `character_name`. It isn't required to make this variable editable.
 
 ### Ghost Objects
 
@@ -90,7 +90,7 @@ They require the methods `ready_up(Node2D)` and `update_self(Vector2)`. You can 
  - `"special"`
  - `"camera"`
 
-When layer is equal to selected, it basicaly means that the object will go into one of the 4 layers that you can choose in the editor:
+When layer is set to selected, it basicaly means that the object will go into one of the 4 layers that you can choose in the editor:
 
  - background
  - back
@@ -98,7 +98,7 @@ When layer is equal to selected, it basicaly means that the object will go into 
  - front
 
 The other layer options will put the object outside of the level editors reach, unless the object is of a special object type.
-For normal objects always use the selected layer.
+Those layers should be reserved for objects with special object types; for normal objects always use the selected layer.
 
 ## `"rect"`
 
@@ -117,12 +117,12 @@ There is currently no way to make a bounding box that isn't a rectangle or squar
 },
 ```
 
-This dictionary dictates any object specific properties you want the user to be able to edit. When making a new object from the selected object,
-the editor will only copy values from the selected object to the new object that are defined here.
+This dictionary dictates any object specific properties you want the user to be able to edit. When instancing a new object from the selected object,
+the editor will only copy values from the selected object that are defined in this dictionary.
 
 PROPERTY_NAME should be the name that you gave to the variable. So if you have a variable named for example `disappear_timer` this should be `"disappear_timer"`.
 
-TYPE should be on of the [Godot variant type constants](https://docs.godotengine.org/en/3.2/classes/class_%40globalscope.html#enum-globalscope-variant-type), depending on what data type the variable is.
+TYPE should be one of the [Godot variant type constants](https://docs.godotengine.org/en/3.2/classes/class_%40globalscope.html#enum-globalscope-variant-type), depending on what data type the variable is.
 The currently supported data types are:
 
  - TYPE_INT
@@ -156,7 +156,7 @@ If STEP is greater than zero, the value will be rounded to a multiple of STEP.
 ```
 *BOOL is either false or true.*
 
-This dictionary dictates which of the 5 universal properties all objects share the user can edit through the [[edit panel|Level-Editor#Item-Edit-Panel]].
+This dictionary dictates which of the 5 universal properties that all objects share can the user edit through the [[edit panel|Level-Editor#Item-Edit-Panel]].
 If a property on this list is set to true, it cannot be edited.
 
 ## `"attachable"`
@@ -166,4 +166,4 @@ If a property on this list is set to true, it cannot be edited.
  - `true`
  - `false`
 
-This property determines if the object is an attachable. You can read more about these types of objects [[here|Attachables]].
+This property determines if the object is an attachable. You can read more about attachables [[here|Attachables]].

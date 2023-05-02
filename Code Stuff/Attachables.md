@@ -5,8 +5,8 @@ An attachables basicaly is an object, that can have other objects attached to it
 
 ### SR Attachables
 
- - Track.tscn
- - SpinningArm.tscn
+ - [[Track.tscn|Track.tscn]]
+ - [[SpinningArm.tscn|SpinningArm.tscn]]
 
 ## Custom Attachables
 

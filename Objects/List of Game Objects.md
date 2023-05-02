@@ -26,6 +26,7 @@ This page contains a list of all game objects.
 
  - [[BreakableGlass.tscn|BreakableGlass.tscn]]
  - [[GroundGeneric.tscn|GroundGeneric.tscn]]
+ - [[MovingPlatform.tscn|MovingPlatform.tscn]]
 
 ### Dangerous
 
@@ -34,6 +35,7 @@ This page contains a list of all game objects.
 
 ### Boosters
 
+ - [[Booster.tscn|Booster.tscn]]
  - [[Mushroom.tscn|Mushroom.tscn]]
 
 ### Attachable
