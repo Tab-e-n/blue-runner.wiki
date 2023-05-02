@@ -45,3 +45,5 @@ Spikes should not be used to prevent players going out of bounds, you should use
 ## Trivia
 
 - Spike.gd is the shortest script in sonic runner, being only 10 lines long with only 4 actually doing anything.
+
+## Pictures

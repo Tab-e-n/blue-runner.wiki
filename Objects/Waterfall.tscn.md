@@ -39,3 +39,5 @@ The frame value determines which frame the Waterfall animation starts at.
 Most of the time it will be usefull only as decoration, however you can use it to hide a cool secret behind it, because it is slightly transparent.
 
 ## Trivia
+
+## Pictures

@@ -48,3 +48,5 @@ However, while on the ground and with a mushroom facing up, if you jump just bef
 Since the hitbox is only on the head of the mushroom, the player can sometimes slide under it, if there is enough space.
 
 ## Trivia
+
+## Pictures

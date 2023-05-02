@@ -31,3 +31,5 @@ Player has no appearence on its own. Instead the object you see is the currently
 ## Usage
 
 ## Trivia
+
+## Pictures

@@ -46,3 +46,5 @@ Even if the level is very long, just scaling up the KillFloor can suffice.
 
 ## Trivia
 
+## Pictures
+
