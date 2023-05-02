@@ -1,5 +1,7 @@
 *This page was last updated with version 1.1.0*
 
+![Mushroom](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/mushroom.png)
+
 Mushroom.tscn is a object that launches the player in the direction it is facing.
 
 ### Game Information
