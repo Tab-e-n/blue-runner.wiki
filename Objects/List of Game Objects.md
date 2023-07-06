@@ -1,4 +1,4 @@
-*This page was last updated with version 1.1.0*
+*This page was last updated with version 1.2.0*
 
 This page contains a list of all game objects.
 
@@ -54,9 +54,10 @@ This page contains a list of all game objects.
 ### Backgrounds
 
  - [[BG_WaterWay.tscn|BG_WaterWay.tscn]]
+ - [[BG_UserUniverse.tscn|BG_UserUniverse.tscn]]
 
 ### Tilesets
 
- - WaterWay.tres
+ - [[WaterWay.tres|WaterWay.tres]]
 
 

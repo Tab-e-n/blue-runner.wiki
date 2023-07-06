@@ -23,7 +23,7 @@ The object should disable it's collision and disappear, as if it was broken.
 
 ### 10010 Mover / Moving
 
-The object has collision. The player gains addition momentum when touching this object.
+The object has collision. The player gains additional momentum when touching this object.
 
 ### 00100 Dangerous
 
@@ -35,8 +35,8 @@ Example objects: [[KillFloor|KillFloor.tscn]]
 
 If the player collides with this object, it will go into the fail state.
 
-Depending on the character and with precise spacing, you are able to jump off these objects, and the player won't consider is as touching them.
-This was a bug in plat that effected all objects, but it was turned into a feature that can be now toggled on or off.
+Depending on the character and with precise spacing, you are able to jump off these objects, and the player object won't consider it as touching them.
+This was a bug in plat that effected all objects, but it was turned into a feature that can be toggled on or off.
 
 Example objects: [[Spike|Spike.tscn]]
 

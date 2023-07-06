@@ -17,4 +17,6 @@ Portals? | None
 
 ## Trivia
 
+ - This level shares a name with the first level of Super Meat Boy.
+
 ## Pictures
