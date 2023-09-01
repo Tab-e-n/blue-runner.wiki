@@ -9,7 +9,7 @@ Creator | Tabin
 [Unlock requirements](https://github.com/Tab-e-n/blue-runner/wiki/Unlock-Requirements) | Always Unlocked
 Par | 6.5s
 Bonuses? | None
-Portals? | Portal to "Crystal Spinner"
+Portals? | Portal to ["Crystal Spinner"](https://github.com/Tab-e-n/blue-runner/wiki/Waterway-(OG)-B-Crystal-Spinner)
 
 ## Description
 
