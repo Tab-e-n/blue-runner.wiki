@@ -15,7 +15,7 @@ Audacity | Sound effect editor
 
 ### Precursors or Referenced Games
 
-More about the history of sr can be found [[on the about page|About#History of Sonic Runner]].
+More about the history of SR can be found [[on the about page|About#History of Sonic Runner]].
 
 Game | Description
 :---: | :---:
