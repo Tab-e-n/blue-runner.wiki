@@ -28,5 +28,5 @@ Greenbox Adventures | Unreleased game, first actual platformer i ever worked on.
 Source | What got made in the image of it
 :---: | :---:
 Super Meat Boy | Just the whole game in general
-Trackmania | [[Ghost|Player.tscn#Ghost.tscn]] mechanic
-Hollow Knight | [[Mushrooms|Mushroom.tscn]]
+Trackmania | [Ghost](https://github.com/Tab-e-n/blue-runner/wiki/Player.tscn#Ghost.tscn) mechanic
+Hollow Knight | [Mushrooms](https://github.com/Tab-e-n/blue-runner/wiki/Mushroom.tscn)
