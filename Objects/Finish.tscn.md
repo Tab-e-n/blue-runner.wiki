@@ -57,5 +57,6 @@ but you don't have to.
 
 ## Pictures
 
+![Screenshot of the finish with XT9 as damsel in the Godot editor](https://github.com/Tab-e-n/blue-runner/wiki/Extra-Pictures/win.png)
 ![Finish in editor with XT9 as damsel](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/Objects/finish_XT9.png)
 ![Finish in editor with S1 as damsel](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/Objects/finish_S1.png)
