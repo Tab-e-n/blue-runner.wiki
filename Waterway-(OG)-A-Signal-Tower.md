@@ -6,7 +6,7 @@ Category | Info
 :---: | :---:
 Filepath | `res://Scenes/waterway/Level_1-A.tscn`
 Creator | Tabin
-[Unlock requirements](https://github.com/Tab-e-n/blue-runner/wiki/Unlock-Requirements) | Always Unlocked
+[Unlock requirements](https://github.com/Tab-e-n/blue-runner/wiki/Unlock-Requirements) | Find a Portal
 Par | 17s
 Bonuses? | None
 Portals? | None
