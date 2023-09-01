@@ -21,7 +21,7 @@ GroundGeneric takes form as a pale white square.
 
 It is solid, so it can be used as ground.
 
-However, it's not accessable in the editor.
+However, it's not accessable in the editor, so it can't be used.
 
 ## Trivia
 
