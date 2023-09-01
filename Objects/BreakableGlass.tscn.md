@@ -45,3 +45,8 @@ moves that would break it, the choice is yours.
 ## Trivia
 
 ## Pictures
+
+![Breakable glass](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/stained_glass.png)
+![Breakable glass when breaking](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/stained_glass_white.png)
+![Unused broken glass particle](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/stained_glass_particle.png)
+![Old breakable glass](https://github.com/Tab-e-n/blue-runner/wiki/Pictures/stained_glass_white.png)

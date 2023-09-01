@@ -52,3 +52,6 @@ Since the hitbox is only on the head of the mushroom, the player can sometimes s
  - The mushroom is a reference to the mushrooms from hollow night. Or at least, that is what my friend told me.
 
 ## Pictures
+
+![Mushroom star particle](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/mushroom_star.png)
+![Mushroom teaser](https://github.com/Tab-e-n/blue-runner/wiki/Pictures/7_mush.gif)

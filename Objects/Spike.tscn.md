@@ -49,3 +49,4 @@ Spikes should not be used to prevent players going out of bounds, you should use
 ![Saw 1](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_1.png)
 ![Saw 2](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_2.png)
 ![Unused Saw 3](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_3.png)
+![Spike screenshot from the Godot editor](https://github.com/Tab-e-n/blue-runner/wiki/Pictures/spike_screenshot.png)
