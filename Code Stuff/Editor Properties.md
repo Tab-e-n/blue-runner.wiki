@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 `editor_properties` is a list of object information, which tells the SR level editor how it should handle the object, among many other things.
 Every object in the editor has `editor_properties`. 
 

@@ -1,10 +1,12 @@
 Welcome to the Sonic Runner wiki!
 
-This place is intended to basicly be a Sonic Runner info dump. It will have everything from lore to documentation to history.
-It will slowly get filled with more pages about the game, whenever i get the time.
+This place is intended to basicly be a Sonic Runner info dump. It has/will have everything from lore to documentation to history.
 
-If you spot any errors, please post them in the Issues tab with the documentation tag.
+Some pages might contain information not yet present in the current release.
 
 Here are some pages where you could start at:
 
 \| [[About Sonic Runner|About]] \| [[Sonic Runner Editor|Sonic-Runner-Editor]] \| [[List of Levels|List-of-Levels]] \| [[List of Game Objects|List-of-Game-Objects]] \| [[List of Relevant Programs|List-of-Relevant-Programs]] \|
+
+It will slowly get filled with more pages about the game, whenever i get the time.
+If you spot any errors, please post them in the Issues tab with the documentation tag.

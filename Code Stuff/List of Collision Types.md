@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 This is a list of all the different Collision Types SR uses. If custom objects can collide with the player,
 (ig. it is a PhysicsBody2D in Godot)
 the binary numbers should be used to set the `collision_layer` and `collision_mask` appropriately,

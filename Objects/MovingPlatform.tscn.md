@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 ![Moving Platform](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/moving_platform.png)
 
 Moving Platform is a simple solid object. It is only solid from the top. If attached to a moving object, it can transfer its velocity onto the player.

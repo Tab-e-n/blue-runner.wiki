@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 The first level of the original Waterway set of levels.
 
 ### Game Information

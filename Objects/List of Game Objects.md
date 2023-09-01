@@ -1,11 +1,9 @@
-*This page was last updated with version 1.2.0*
-
 This page contains a list of all game objects.
 
 ### Player
 
  - [[Player.tscn|Player.tscn]]
- - [[Ghost.tscn|Ghost.tscn]]
+ - [[Ghost.tscn|Player.tscn#Ghost.tscn]]
  - [[Player_Old.tscn|Player_Old.tscn]]
 
 ### Character
@@ -16,7 +14,7 @@ This page contains a list of all game objects.
  - [[Template_Character.tscn|Template_Character.tscn]]
  - [[missing_Character.tscn|missing_Character.tscn]]
 
-### Decor
+### Decorative
 
  - [[HoverText.tscn|HoverText.tscn]]
  - [[Light_Point.tscn|Light_Point.tscn]]

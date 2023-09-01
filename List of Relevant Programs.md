@@ -15,10 +15,12 @@ Audacity | Sound effect editor
 
 ### Precursors or Referenced Games
 
+More about the history of sr can be found [[on the about page|About#History of Sonic Runner]].
+
 Game | Description
 :---: | :---:
 plat; the video game | Simple fun plat-. SR was developed from this game.
-Softlocked | Game jam game, it's about you trying to softlock yourself.
+Softlocked | Game jam game, it's about you trying to softlock yourself. Bad.
 Greenbox Adventures | Unreleased game, first actual platformer i ever worked on.
 
 ### Inspiration
@@ -26,4 +28,5 @@ Greenbox Adventures | Unreleased game, first actual platformer i ever worked on.
 Source | What got made in the image of it
 :---: | :---:
 Super Meat Boy | Just the whole game in general
-Trackmania | Ghost mechanic
+Trackmania | [[Ghost|Player.tscn#Ghost.tscn]] mechanic
+Hollow Knight | [[Mushrooms|Mushroom.tscn]]

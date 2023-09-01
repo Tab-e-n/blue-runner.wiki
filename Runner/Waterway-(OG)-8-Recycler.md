@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 The eight level of the original Waterway set of levels.
 
 ### Game Information
@@ -22,6 +20,6 @@ they can get above the waterfall where they can find a portal to the level "Reme
 
 ## Trivia
 
- - This level's name is a reference to the fact that the level's layout is a recycled layout from the SR's predecessor "plat; the video game".
+ - This level's name is a reference to the fact that the level's layout is a recycled layout from SR's predecessor "plat; the video game".
 
 ## Pictures

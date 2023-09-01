@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 This page contains almost every level i made for sonic runner, excluding levels that weren't interesting in any way.
 
 ### Waterway (OG)

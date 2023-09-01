@@ -1,6 +1,4 @@
-*This page was last updated with version 1.1.0*
-
-Collectible is a bonus.
+Collectible is a bonus objective that you can pick up. Collecting enough of these in the main game can get you unique rewards.
 
 ### Game Information
 
@@ -41,6 +39,7 @@ but that way isn't very obvious, you could place a collectible there.
 
 You should only have 3 collectibles in a level, one with each id, since otherwise collecting one collectible of an id will collect all others of the same id,
 which might not be desireable. On the other hand, you can have as many different unlocks in a level as you want.
+(How to setup unlocks is more thoroughly explained [[here|Unlock Requirements]])
 
 ## Trivia
 

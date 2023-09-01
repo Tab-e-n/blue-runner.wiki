@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 A simple animated waterfall.
 
 ### Game Information

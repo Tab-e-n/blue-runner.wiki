@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 ![Mushroom](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/mushroom.png)
 
 Mushroom.tscn is a object that launches the player in the direction it is facing.
@@ -42,7 +40,7 @@ and a yellow line which shows how far it launches [[S1|S1_Character.tscn]].
 
 Whenever you touch the mushroom, it launches you towards the direction of its head. The strenght of the launch is determined by the size of the mushroom,
 or by the value of `boost_strenght`. If the player is moving in the same direction in which the mushroom launches, and they are going faster than the mushrooms launch speed,
-it will add some launch momentum to the players momentum, making them go faster. If they are going the opposite direction, or `overwrite_momentum` is turned on, the mushroom will always override the players momentum.
+it will add some launch momentum to the players momentum, making them go even faster. If they are going the opposite direction, or `overwrite_momentum` is turned on, the mushroom will override the players momentum.
 
 The player won't get launched farther if they hold down the jump button when the mushroom boosts them.
 However, while on the ground and with a mushroom facing up, if you jump just before touching the mushroom, the jump and the lauch from the mushroom can combine into a higher launch. 
@@ -50,5 +48,7 @@ However, while on the ground and with a mushroom facing up, if you jump just bef
 Since the hitbox is only on the head of the mushroom, the player can sometimes slide under it, if there is enough space.
 
 ## Trivia
+
+ - The mushroom is a reference to the mushrooms from hollow night. Or at least, that is what my friend told me.
 
 ## Pictures

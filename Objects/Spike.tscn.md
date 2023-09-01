@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 Spike is a basic object that poses a threat to the player.
 
 ### Game Information
@@ -31,7 +29,7 @@ Spike has no edit mode interactions.
 Despite what it's name might imply, spike has an appearence of two spinning sawblades, the larger and lighter colored blade spinning clockwise,
 and the smaller and darker colored blade spinning counter clock wise.
 
-When placing it in the editor, it also gains a red circle, which indicates it's hitbox.
+When placing it in the editor, it also has a red circle on top, which indicates it's hitbox.
 
 ## Usage
 
