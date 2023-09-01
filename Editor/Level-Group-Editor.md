@@ -1,6 +1,6 @@
 
 The Level Group Editor is a part of the [[Sonic Runner Editor|Sonic Runner Editor]].
-It helps with the making of [[Level Groups|Level Groups]].
+It helps with the making of [[Level Groups|Level Group]].
 
 This editor is controled by the mouse. There is no need to save since the editor saves your
 group automatically.
