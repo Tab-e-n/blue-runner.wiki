@@ -9,7 +9,7 @@ Creator | Tabin
 [Unlock requirements](https://github.com/Tab-e-n/blue-runner/wiki/Unlock-Requirements) | Always Unlocked
 Par | 7.5s
 Bonuses? | None
-Portals? | Portal to "Signal Tower"
+Portals? | Portal to ["Signal Tower"](https://github.com/Tab-e-n/blue-runner/wiki/Waterway-(OG)-A-Signal-Tower)
 
 ## Description
 
