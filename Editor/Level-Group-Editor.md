@@ -37,5 +37,5 @@ On the left you can select any level out of the 20 slots for level you have.
 Once you have a level selected, on the right you can edit the name, creator, icon and base
 of the level if they aren't what you wan't. Bellow these you can edit the levels [[unlock requirements|Unlock-Requirements]].
 
-Slots that don't have a level in them are unselectable and appear gray with a question mark
+Slots that don't have a level in them are unselectable in SR and appear gray with a question mark
 on them. **You can't change the icons or bases of these levels to fit with other levels bases and icons.**
