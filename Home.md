@@ -2,7 +2,7 @@ Welcome to the Sonic Runner wiki!
 
 This place is intended to basicly be a Sonic Runner info dump. It has/will have everything from lore to documentation to history.
 
-Some pages might contain information not yet present in the current release.
+Some pages might contain information about stuff not yet present in the current release.
 
 Here are some pages where you could start at:
 
