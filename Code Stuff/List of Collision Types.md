@@ -12,12 +12,14 @@ Object won't have collision.
 
 ### 10000 Solid
 
-The object has collision. The player will not have any special reaction to touching it, unless the object is coded to do something to them.
+The object has collision. The player will not have any special reaction to touching it, unless the objects code is made to do something to them.
 
 ### 11000 Breakable
 
 The object has collision. When the player has `break_breakables` turned on and collides with this object, the player will set the objects `break_active` to true and `break_position` to the players position.
 The object should disable it's collision and disappear, as if it was broken.
+
+Example objects: [[BreakableGlass|BreakableGlass.tscn]]
 
 ### 10010 Mover / Moving
 
@@ -40,7 +42,7 @@ Example objects: [[Spike|Spike.tscn]]
 
 ### 00011 Teleporter
 
-If the player collides with this object, the player will stop moving and stop recieving input. The player will then call the object `teleport()` method with these parameters:
+If the player collides with this object, the player will stop moving and stop recieving input. The player will then call the object's `teleport()` method with these parameters:
 
 ```
 teleport(TIMER, COLLECTIBLE, UNLOCK, RECORDING)

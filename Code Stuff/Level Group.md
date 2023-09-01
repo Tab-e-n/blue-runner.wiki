@@ -4,7 +4,7 @@ you are selecting levels, and are basically used to group levels together.
 They allow to control how levels are accessed and presented in the level select screen.
 
 There is no limit on how many levels can be in a level group, however only up to 20 levels
-can be selected from the main menu.
+can be selected from the menu.
 
 Level groups also have info about the author. This can be hidden so it isn't in the level select screen.
 
@@ -12,30 +12,29 @@ Level groups also have info about the author. This can be hidden so it isn't in 
 
 ### Background
 
-Level Groups can have background that appear in the level select screen.
+Level Groups can have backgrounds.
 
-The backgrounds that are allowed are the backgrounds that levels can use,
-but unlike levels, you cannot edit them. They will always use their default
-appearence.
+Backgrounds for level groups are shared with levels, but unlike levels,
+you cannot edit them. They will always use their default appearence.
 
 ### Logo
 
 Every group can have it's own logo when selecting it. In the folder where the
-group is saved, you can add a png named "logo.png" and the SR will load it.
+group is saved, you can add a png named "logo.png" and SR will load it.
 
 ### Title
 
 Every group can have it's own title above where the levels. In the folder where the
-group is saved, you can add a png named "title.png" and the SR will load it.
+group is saved, you can add a png named "title.png" and SR will load it.
 
 ### UI Color
 
-Groups can have their own color that colors certain UI elements, like the level info panel
+Groups can have their own color that tints certain UI elements, like the level info panel
 on the left, and the group completion in the top right.
 
 ## Level Statistics
 
-Groups track how much you completed them. They track how many levels had you beaten in the group,
+Groups track how much you completed them. They track how many of the groups levels you had beaten,
 how many you have par-ed, how many you have unlocked and how many bonuses you collected.
 
 All of these statistics are displayed in the top right.

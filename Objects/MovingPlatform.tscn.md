@@ -33,12 +33,12 @@ Moving Platform appears as a short but wide metal platform. In its center it has
 
 ## Usage
 
-Moving platform can obviously be used as ground. It has its benefits over tiles, since you can more precisely set the height, whereas tiles only allow for certain chunks of height.
+Moving platform can obviously be used as a surface to stand on. It has it's benefits over tiles, since you can more precisely set the height, whereas tiles only allow for certain chunks of height.
 You can also put it on an object like a Spinning Arm, which can provide the player a boost, because the platform will give the player the momentum it has while its moving.
 
 Unlike other objects, the Moving Platform cannot be rotated by being on another spinning object, and will always remain at the rotation the level designer set it to.
 
-The player can also snap slightly to the surface when jumping from bellow. 
+The player can also snap slightly to the surface of a platform when jumping from bellow. 
 
 ## Trivia
 

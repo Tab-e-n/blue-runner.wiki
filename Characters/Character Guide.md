@@ -1,10 +1,13 @@
-This page is made to explain how to play every character in SR.
+This page is made to explain how to play as every character in SR.
 
 *This page assumes that the user has default keybindings.*
 
 # General Information
 
 ## System Mechanics
+
+Some mechanics are felt across all of the cast. So they are listed separately
+so we don't have to repeat them.
 
 ### Gravity
 
@@ -44,7 +47,7 @@ even if you are in the air.
 
 Some objects are tagged as semi-solid, for example [[Spikes|Spike.tscn]].
 If you press the spacebar near these objects, you can wall jump
-off of like if they were solid, but without actually colliding with them.
+off of them like if they were solid, but without actually colliding with them.
 However, this jump is quite precise, since there is only a small window
 where the game will allow you to wall jump without colliding,
 so it doesn't come without risk.
@@ -60,7 +63,7 @@ These moves are listed with their respective characters.
 
 # S1
 
-[[S1|S1]] is the first character you play as, a lot of character are derivative of it,
+[[S1|S1]] is the first character you play as, a lot of characters are derivative of it,
 and some levels will lock you with it, so learning what you can do with it is very important.
 
 Playable characters that share their code with S1:
@@ -89,8 +92,8 @@ so if you can, turning on the ground is prefered.
 When you press ctrl on the ground, S1 starts a slide.
 This instantly makes you go at a set speed in the direction S1 was facing.
 
-Since S1 is on the ground while sliding, it's hitbox becomes shorter verticaly,
-at the cost of also being longer horizontaly.
+Since S1 lies on the ground while sliding, it's hitbox becomes shorter vertically,
+at the cost of also being longer horizontally.
 Sliding allows you to go into tight gaps that you cannot go into while standing.
 
 As long as you are holding down ctrl, you will continue sliding.
@@ -115,7 +118,7 @@ Since S1's has bad turning speed while in the air, the drop is useful for saving
 from going into a wall of spikes.
 
 The drop is good at reducing air time for faster times, but because of the lost horizontal
-momentum, it can slow you down aswell.
+momentum, it can slow you down as well.
 
 When you land with the drop, if you are still holding down ctrl, S1 will immediately
 start a slide.
@@ -126,7 +129,7 @@ When you initiate a drop, you can hold ctrl during it.
 This extends the drops functionality.
 
 Firstly, colliding with any brakeable blocks will destroy them.
-**S1 is unable to destroy them otherwise.**
+**S1 is unable to destroy breakable blocks otherwise.**
 
 Secondly, if you hold ctrl for long enough, S1 will sparkle,
 and once you land while still holding down ctrl, you will initiate a dropslide,

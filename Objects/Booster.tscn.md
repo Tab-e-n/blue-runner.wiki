@@ -34,7 +34,7 @@ Booster has no edit mode interactions.
 
 ## Usage
 
-When you touch a booster, it launches in the direction it is facing. The strenght of the launch is determined by the value of `boost_strenght`.
+When you touch a booster, it launches you in the direction it is facing. The strenght of the launch is determined by the value of `boost_strenght`.
 If the player is moving in the direction the booster is facing, and they are going faster than the boosters launch speed,
 it will add some launch momentum to the players momentum, making them go even faster. If they are going the opposite direction, or `overwrite_momentum` is turned on, the booster will override the players momentum.
 

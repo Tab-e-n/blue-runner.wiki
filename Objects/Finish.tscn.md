@@ -1,3 +1,5 @@
+![Finish](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/Objects/Finish.tscn.png)
+
 Finish represents the end point of the level. When a player touches it, they complete the level.
 
 ### Game Information
@@ -30,7 +32,7 @@ Finish has no edit mode interactions.
 
 ## Description
 
-Finish can be either [[XT9|XT9]] or [[S1|S1]] calling for help. Which is chosen depends on what type is it set to,
+Finish can be either [[XT9|XT9]] or [[S1|S1]] calling for help. Which is chosen depends on what type it is set to,
 and what character the player is playing as.
 
 In the editor finish is represented with a head of the character that is chosen to appear as the damsel,
@@ -54,3 +56,6 @@ but you don't have to.
 ## Trivia
 
 ## Pictures
+
+![Finish in editor with XT9 as damsel](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/Objects/finish_XT9.png)
+![Finish in editor with S1 as damsel](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/Objects/finish_S1.png)
