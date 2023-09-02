@@ -55,3 +55,11 @@ $p$ number of par-ed levels, $u$ number of unlocked levels and $b_p$ number of b
 
 The level group and the levels in it can be set to only be available after certain [[unlock requirements|Unlock-Requirements]] are met.
 [[Unlock requirements|Unlock-Requirements]] are discussed more on their page.
+
+## Custom Images in Levels
+
+Every level group has their own folder where they can store images. These images can then
+be loaded as decor into levels using [[ExternalImage|ExternalImage.png]].
+
+Although this is a far cry from full on mod support, level groups are the current best way
+to make anything resembling mods without the need for a seperate executable.

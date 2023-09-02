@@ -1,30 +1,51 @@
 
-GroundGeneric is a remnant from plat that might gain purpose again in future updates, or be deleted
-forever.
+GroundGeneric is an object whose main purpose is to make [[custom external images|ExternalImage.tscn]] have collision.
 
 ### Game Information
 
 Category | Info
 :---: | :---:
 Filepath | `res://Objects/GroundGeneric.tscn`
-Script | *No script*
+Script | GroundGeneric.gd
 [Collision Type](https://github.com/Tab-e-n/blue-runner/wiki/List-of-Collision-Types) | Solid
-Can be placed in Editor? | No
-[Object Type](https://github.com/Tab-e-n/blue-runner/wiki/Editor-Properties) | N/A
-[Object Layer](https://github.com/Tab-e-n/blue-runner/wiki/Editor-Properties) | N/A
+Can be placed in Editor? | Yes
+[Object Type](https://github.com/Tab-e-n/blue-runner/wiki/Editor-Properties) | Normal
+[Object Layer](https://github.com/Tab-e-n/blue-runner/wiki/Editor-Properties) | Selected
+
+### Editable Properties
+
+Property | Type
+:---: | :---:
+`scale` | Vector2
+`z_index` | int
+`color` | Color
+`order` | int
+`completely_invisible` | bool
+
+### [[Edit Mode|Level-Editor#Edit]] Interactions
+
+GroundGeneric has no edit mode interactions.
 
 ## Description
 
-GroundGeneric takes form as a pale white square.
+GroundGeneric is invisible, and can only be seen when standing next to it, or on it.
+
+In the editor it looks like a white transparent box.
 
 ## Usage
 
-It is solid, so it can be used as ground.
+It's intended use is to make [[external images|ExternalImage.tscn]] in [[level groups|Level-Group]] solid, so you
+can have custom ground. If this is how you are intending to use this object, `completely_invisible` should be turned
+on, so GroundGeneric's doesn't appear over your textures.
 
-However, it's not accessable in the editor, so it can't be used.
+It can also so be used as a boundary that prevents players from entering a specific area, without needing to kill them
+or block that area off.
+
+Since it is mostly invisible, players won't initially know it's there, so keep that in mind.
 
 ## Trivia
 
- - Plat was entirely made out of GroundGeneric.
+ - GroundGeneric was a remnant from plat that gained new purpose in v2.0.0.
+ - Plat was entirely made out of GroundGeneric. Back then it was a white box.
 
 ## Pictures

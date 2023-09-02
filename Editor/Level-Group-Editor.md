@@ -13,21 +13,28 @@ while at the bottom is everything pertaining to individual level managment.
 The top panel has every setting related to the group in it.
 On the left of the top panel are located three buttons:
 
- - Exit button on top, looks like a cross.
+ - Exit button on top, looks like a exit door.
  - New group button in the middle, looks like a file with a plus on it.
  - Load group button at the bottom, looks like a file with lines on it.
 
 These all do the respective things they are named after.
 
-On the right is located a button with a cog on it. This will toggle between
-the level group settings and the level groups logo and title.
+On the right you can find toggleable buttons that switch between a few submenus the top pane has.
 
-**Currently there is no way to edit the logo and title through the editor.
+
+ - Group Settings button on top, looks like a cog.
+ - Group Sprites button in the middle, looks like a paintbrush.
+
+When none of these buttons are toggled, the level groups title and logo can be seen, with a
+button next to them to refresh them if needed. **Currently there is no way to edit the logo or title through the editor.
 This must be done manually.**
 
-when the level group settings are visible, you are able to edit the name of the level groups author and
+The level group settings enable you to edit some information about the level group. You can edit the name of the level groups author and
 if the name is visible on the left, the groups [[unlock requirements|Unlock-Requirements]] in the middle,
 and the group's background and ui color on the right.
+
+The level group sprites shows you a preview of all the sprites levels inside of the level group can access using [[ExternalImage|ExternalImage.tscn]].
+You can import new images by pressing the butoon with a plus on it. All images must be in the png format, SR won't load them otherwise.
 
 ## Bottom
 
@@ -35,7 +42,8 @@ The bottom of the editor is dedicated to editing the info of levels in the level
 On the left you can select any level out of the 20 slots for level you have.
 
 Once you have a level selected, on the right you can edit the name, creator, icon and base
-of the level if they aren't what you wan't. Bellow these you can edit the levels [[unlock requirements|Unlock-Requirements]].
+of the level if they aren't what you wan't. Above these you can edit the slots [[unlock requirements|Unlock-Requirements]], and
+change what the level is in the slot.
 
 Slots that don't have a level in them are unselectable in SR and appear gray with a question mark
 on them. **You can't change the icons or bases of these levels to fit with other levels bases and icons.**

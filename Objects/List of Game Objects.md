@@ -16,6 +16,7 @@ This page contains a list of all game objects.
 
 ### Decorative
 
+ - [[ExternalImage.tscn|ExternalImage.tscn]]
  - [[HoverText.tscn|HoverText.tscn]]
  - [[Light_Point.tscn|Light_Point.tscn]]
  - [[Waterfall.tscn|Waterfall.tscn]]

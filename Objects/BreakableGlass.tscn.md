@@ -1,5 +1,5 @@
 
-BreakableGlass is exactly what it's name says. Glass that breaks.
+Breakable glass is exactly what it's name says. Glass that breaks.
 
 ### Game Information
 
@@ -23,17 +23,17 @@ Property | Type
 
 ### [[Edit Mode|Level-Editor#Edit]] Interactions
 
-BreakableGlass has no edit mode interactions.
+Breakable glass has no edit mode interactions.
 
 ## Description
 
-BreakableGlass takes form as yellow stained glass.
+Breakable glass takes form as yellow stained glass.
 
 Upon breaking it flashes white and disappears.
 
 ## Usage
 
-BreakableGlass can be used to add extra flare to levels, however don't over use it as that
+Breakable glass can be used to add extra flare to levels, however don't over use it as that
 may end up in it becoming boring.
 
 You can also use it to force specific moves to break it, giving you more
