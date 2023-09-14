@@ -54,3 +54,4 @@ level group menu, and the many more hidden levels accessible with portals.
 ## Pictures
 
 ![Portal Sprite Sheet](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/portal.png)
+The sprite sheet of the portal animation.

@@ -54,4 +54,7 @@ Since the hitbox is only on the head of the mushroom, the player can sometimes s
 ## Pictures
 
 ![Mushroom star particle](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/mushroom_star.png)
+The particle that Mushroom uses when you touch it.
+
 ![Mushroom teaser](https://github.com/Tab-e-n/blue-runner/wiki/Pictures/7_mush.gif)
+An old teaser of the Mushroom i sent to a classmate.
