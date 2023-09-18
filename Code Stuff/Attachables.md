@@ -2,7 +2,7 @@ Attachables are special kinds of objects that have the [[editor property|Editor-
 An attachable is basically an object that can have other objects attached to it, hence the name.
 
 In the godot editor, you can "attach" nodes however you like, but when i was making the level editor,
-I opted to not allow the same amount of freedom, because i thought i would implement it poorly
+I opted to not allow the same amount of freedom, because i thought my implementation would be poorly made
 with my skills at the time. Even then this more limited version still took a good chunk of time to
 make work.
 
@@ -38,4 +38,4 @@ func detached(node : Node2D):
 ```
 
 This is the minimum required code, because the editor adds the new item as a child node by itself, and you are only required to track them,
-so the don't get lost. The second line in `attached()` is there because otherwise the attached object would be misaligned when placed.
+so they don't get lost. The second line in `attached()` is there because otherwise the attached object would be misaligned when placed.

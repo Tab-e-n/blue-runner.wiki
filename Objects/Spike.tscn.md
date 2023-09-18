@@ -46,14 +46,18 @@ Spikes should not be used to prevent players going out of bounds, you should use
 
 ## Pictures
 
-![Saw 1](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_1.png)
 The back part of the saw.
 
-![Saw 2](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_2.png)
+![Saw 1](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_1.png)
+
 The front part of the saw.
 
-![Unused Saw 3](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_3.png)
+![Saw 2](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_2.png)
+
 Spike used to be made out of 3 sprites. This sprite is currently unused.
 
-![Spike screenshot from the Godot editor](https://github.com/Tab-e-n/blue-runner/wiki/Pictures/spike_screenshot.png)
+![Unused Saw 3](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/saw_3.png)
+
 Screenshot of a Spike in the Godot editor.
+
+![Spike screenshot from the Godot editor](https://github.com/Tab-e-n/blue-runner/wiki/Pictures/spike_screenshot.png)

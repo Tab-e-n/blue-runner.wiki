@@ -85,3 +85,5 @@ it might be distracting to have a ghost. It that scenario, you may wan't to leav
 Ghost's position doesn't matter.
 
 ## Trivia
+
+ - This mechanic is taken from Trackmania.

@@ -1,4 +1,4 @@
-Collectible is a bonus objective that you can pick up. Collecting enough of these in the main game can get you unique rewards.
+Collectible gives the palyer a bonus objective that they can pick up. Collecting enough of these in the main game can get you unique rewards.
 
 ### Game Information
 
@@ -28,7 +28,7 @@ Using the left button, you can change the id of the collectible.
 
 A collectible appears as a small teal bolt. If it is a unlock, it is a teal key instead.
 
-The collectible's hitbox is larger than the bolt / key, and the color of the hitbox changes with the collectible's id.
+The collectible's hitbox is larger than the bolt / key, and in the editor the color of the hitbox changes with the collectible's id.
 
 ## Usage
 
@@ -38,7 +38,7 @@ You can also use it as an incentive for the player to do something, like if the 
 but that way isn't very obvious, you could place a collectible there.
 
 You should only have 3 collectibles in a level, one with each id, since otherwise collecting one collectible of an id will collect all others of the same id,
-which might not be desireable. On the other hand, you can have as many different unlocks in a level as you want.
+which might not be desireable. On the other hand, you can have as many different unlock keys in a level as you want.
 (How to setup unlocks is more thoroughly explained [[here|Unlock Requirements]])
 
 ## Trivia

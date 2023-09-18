@@ -40,4 +40,6 @@ Most of the time it will be usefull only as decoration, however you can use it t
 
 ## Pictures
 
+The spritesheet of the waterfall.
+
 ![Waterfall Source](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/decor_waterfall.png)

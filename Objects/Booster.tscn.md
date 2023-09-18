@@ -46,4 +46,6 @@ Booster's low profile makes it easy to miss, so keep that in mind when using it.
 
 ## Pictures
 
+The boosters particle effect sprite sheet.
+
 ![Booster Effect](https://github.com/Tab-e-n/blue-runner/blob/vanilla/Visual/booster_effect.png)

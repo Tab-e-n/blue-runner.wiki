@@ -28,13 +28,13 @@ Property | Type
 
 ### [[Edit Mode|Level-Editor#Edit]] Interactions
 
-Once you type the filename of your texture, press left clock while in edit mode to refresh
-and load your image.
+Once you type the filename of your texture, press left click while in edit mode to refresh
+and load your new image.
 
 ## Description
 
-If ExternalImage can't it's picture, it becomes a small red X.
-Otherwise it show the picture it loaded.
+If ExternalImage can't load it's picture, it becomes a small red X.
+Otherwise it will show the picture it has loaded.
 
 ## Usage
 

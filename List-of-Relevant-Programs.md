@@ -1,5 +1,3 @@
-*This page was last updated with version 1.1.0*
-
 This page contains a list of all programs that are in some way relevenant to Sonic Runner,
 either being its precursor, great help when developing it or an inspiration.
 
@@ -30,3 +28,4 @@ Source | What got made in the image of it
 Super Meat Boy | Just the whole game in general
 Trackmania | [Ghost](https://github.com/Tab-e-n/blue-runner/wiki/Player.tscn#Ghost.tscn) mechanic
 Hollow Knight | [Mushrooms](https://github.com/Tab-e-n/blue-runner/wiki/Mushroom.tscn)
+Sonic Mania | [Dropslide](https://github.com/Tab-e-n/blue-runner/wiki/Character-Guide#Strong-Drop)
