@@ -34,13 +34,15 @@ I mean it kinda worked but at the cost of the level editor crashing if you place
 with stuff like deleting the save permanentaly locking you out of the game, and the game not even functioning on launch. These were truly dark times for Sonic Runner.
 
 A day later i made a slightly better release but the problems the game had faced were to big to fixed by a few hotfixes. So i went an on February 12, 2023, i released
-v1.1.0 THE I FIX MANY F*** UPS UPDATE, which as the name suggests, fixes my f*** ups. It had enough new features to be a minor update itstead of a patch somehow. And suprisingly,
+v1.1.0 THE I FIX MANY F*** UPS UPDATE, which as the name suggests, fixes my fuck ups. It had enough new features to be a minor update instead of a patch somehow. And suprisingly,
 This is quite a stable release. This should have been the real v1.0.0 release, i just couldn't wait.
 
-Up until this point this game was developed quite often, with only a few small breaks that i remember. But now, as of writing this, its September 1, 2023.
-I have been on an over extended break from Sonic Runner, seeing that it has been 7 months since the last update, when it took only a month each for the previous two.
-Also the game's 2 year anniversary is comming up in spring 2024, and i have started to get back into this game. So it looks like i have the motivation, and a deadline,
-to complete the update i have been neglecting. Only time will tell what will happen...
+Up until this point this game was developed quite often, with only a few small breaks that i remember. And i was starting to feel a little burned out.
+I still wanted to finish the game, i was just very hard for me to work on it for some reason.
+So i took a break from Sonic Runner. The break was probably a little longer than neccesary, it was 7 months, some people take a break for like 1 or 2 and are fine but this worked for me.
+
+I got the motivation to work on this game again in September, so i went and revamped the menu, very cool!
+And the obviously immediately after i started work on a completly different project for school, so now i am not working on SR again. Whoops! I guess there may not be anything prepared for the 2 years of development milestone. Oh well, maybe next time.
 
 ## Trivia
 
